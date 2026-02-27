@@ -1,12 +1,12 @@
-import { HTML } from '../../assets/js/libs/afrontend/index.js'
-import { initializeApp } from '../../assets/js/apis/firebase/app/index.js'
-import { getFirestore } from '../../assets/js/apis/firebase/firestore/index.js'
-import { getDatabase, ref, set } from '../../assets/js/apis/firebase/database/index.js'
-import { PageComponent } from '../../assets/js/components/page.component.js'
-import { ButtonComponent } from '../../assets/js/components/button.component.js'
-import { InputComponent } from '../../assets/js/components/input.component.js'
-import firebase from '../../assets/js/config/firebase/index.js'
-import * as RDAP from '../../assets/js/apis/rdap.js'
+import { HTML } from './libs/afrontend/index.js'
+import { initializeApp } from './apis/firebase/app/index.js'
+import { getFirestore } from './apis/firebase/firestore/index.js'
+import { getDatabase, ref, set } from './apis/firebase/database/index.js'
+import { PageComponent } from './components/page.component.js'
+import { ButtonComponent } from './components/button.component.js'
+import { InputComponent } from './components/input.component.js'
+import firebase from './config/firebase/index.js'
+import * as RDAP from './apis/rdap.js'
 
 class nPre extends HTML {
   getName() { return 'pre' }
