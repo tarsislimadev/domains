@@ -1,0 +1,19 @@
+{
+  "name": "domains",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarsislimadev/domains.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tarsislimadev/domains/issues"
+  },
+  "homepage": "https://github.com/tarsislimadev/domains#readme"
+}
