@@ -1,1 +1,0 @@
-export default 'AIzaSyCB3WyYsenNFNqvATYhP1LqL4Empdgsnv0'
